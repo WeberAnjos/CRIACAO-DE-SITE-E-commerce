@@ -1,0 +1,486 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    height: 10vh;
+    background-color: #160D18;
+    display: flex;
+    position: fixed;
+}
+
+.logoDiv {
+    width: 10%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+.logoDiv img {
+    margin-left: 10%;
+}
+
+.pesquisa {
+    width: 65%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+.pesquisa form {
+    width: 100%;
+}
+
+.pesquisa input {
+    width: 100%;
+    height: 5vh;
+    border-radius: 30px;
+    padding-left: 2%;
+}
+
+.login {
+    width: 20%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.login a:hover {
+    background-color: #002136;
+    border: 1px solid #23145B;
+    transition: 0.5s;
+}
+
+.login a {
+    color: white;
+    text-decoration: none;
+    padding: 1vh 10%;
+    background-color: #093A59;
+    border-radius: 12px;
+    margin-left: 15%;
+    font-size: 17px;
+    border: 1px solid #002136;
+}
+
+.menu {
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    background-color: #093A59;
+    display: none;
+    right: 0;
+}
+
+.imgMenu {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+#check {
+    opacity: 0;
+}
+
+#check:checked~.menu {
+    display: block;
+}
+
+.cabeca {
+    width: 100%;
+    height: 10vh;
+    background-color: #160D18;
+    display: flex;
+}
+
+.menuLogo {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    margin-left: 4%;
+}
+
+.imgVolta {
+    width: 50%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 5%;
+    cursor: pointer;
+}
+
+.paginas {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.paginas a {
+    margin-top: 4vh;
+    padding: 1vh 3%;
+    background-color: #002136;
+    width: 160px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 10px;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+.menuCadastre {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .logoDiv {
+        display: none;
+    }
+
+    .pesquisa {
+        width: 90%;
+        margin-left: 2%;
+    }
+
+    .login {
+        display: none;
+    }
+    
+    .menuCadastre {
+        display: block;
+    }
+}
+
+.redesMenu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.redesMenu img {
+    margin: 2%;
+    cursor: pointer;
+}
+
+.direitosMenu {
+    text-align: center;
+    margin-top: 5vh;
+}
+
+.direitosMenu h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#parte2 {
+    background-color: #23145B;
+    width: 100%;
+    height: auto;
+    padding-top: 10vh;
+    padding-bottom: 1vh;
+}
+
+.banner {
+    width: 100%;
+    height: 35vh;
+}
+
+.org01 {
+    display: flex;
+    width: 100%;
+    height: 20vh;
+    justify-content: center;
+    margin: 6vh 0 10vh 0;
+}
+
+.imgs01 {
+    width: 20%;
+    height: 20vh;
+    margin: 0 2%;
+}
+
+.org02 {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+}
+
+.org02 div {
+    width: 50%;
+    height: 20vh;
+}
+
+.div01 {
+    display: flex;
+    align-items: center;
+    margin-left: 2%;
+}
+
+.div01 h2 {
+    padding-left: 4%;
+    color: white;
+    font-family: 'Arial Narrow Bold', sans-serif;
+    font-weight: 600;
+}
+
+.div02 {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    margin-right: 2%;
+}
+
+.div02 a {
+    right: 0;
+    padding: 2vh 4%;
+    background-color: #026F6E;
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+    font-family: 'Arial Narrow Bold', sans-serif;
+    border-radius: 40px;
+    margin-right: 5%;
+    border: #026F6E 1px solid;
+}
+
+.div02 a:hover {
+    background-color: #0D3840;
+    transition: 0.5s;
+    border: #002136 1px solid;
+}
+
+.org03 {
+    width: 100%;
+    height: auto;
+    margin: 5vh 0% 15vh 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.produto {
+    width: 20%;
+    height: auto;
+    background-color: #0D3840;
+    margin: 0 2% 0;
+    border-radius: 20px;
+    padding-bottom: 2vh;
+}
+
+@media (max-width: 930px) {
+    .org01 {
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .imgs01 {
+        width: 300px;
+        height: 150px;
+        margin-bottom: 10vh;
+    }
+
+    .div01 {
+        width: 60%;
+    }
+
+    .produto {
+        margin-bottom: 10vh;
+    }
+
+    .produto {
+        width: 250px;
+        height: auto;
+    }
+}
+
+.org03 h3 {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-left: 1%;
+}
+
+.produto div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.org03 a {
+    padding: 3vh 30%;
+    background-color: #1CA39E;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    border: #1CA39E 1px solid;
+}
+
+.org03 a:hover {
+    background-color: #006A7E;
+    transition: 0.5s;
+    border: #002136 1px solid;
+}
+
+.qualidades {
+    width: 100%;
+    height: 60vh;
+    background-color: #1a071f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.qualidades div {
+    width: 300px;
+    height: 300px;
+    background-color: #093A59;
+    margin: 2%;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: #095179 solid 3px;
+}
+
+.qualidades div:hover {
+    background-color: #002136;
+    transition: 0.5s;
+}
+
+.qualidades div:hover img {
+    background-color: #093A59;
+    transition: 0.5s;
+}
+
+.qualidades div img {
+    background-color: #006A7E;
+    padding: 5%;
+    border-radius: 5px;
+}
+
+.qualidades div h2 {
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+@media (max-width: 550px) {
+    .qualidades {
+        height: auto;
+        padding: 4vh 0;
+        flex-wrap: wrap;
+    }
+}
+
+.espaco {
+    width: 100%;
+    height: 20vh;
+    background-color: #23145B;
+}
+
+.rodape {
+    background-color: #160D18;
+    width: 100%;
+    height: auto;
+    padding-bottom: 3vh;
+}
+
+.orgFinal {
+    display: flex;
+}
+
+.divFinal1 {
+    width: 20%;
+    height: 50vh;
+    margin: 3vh 0 0 4%;
+    display: flex;
+    flex-direction: column;
+}
+
+.divFinal1 h2 {
+    color: white;
+    background-color: #093A59;
+    padding: 1vh 4%;
+    width: 90%;
+    border-radius: 15px;
+}
+
+.AlinhamentoFinal {
+    width: 100%;
+    text-align: center;
+}
+
+.divFinal1 a {
+    color: white;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    margin-top: 1.5vh;
+}
+
+.divFinal1 a:hover {
+    text-decoration: underline;
+}
+
+.redes {
+    width: 25%;
+    height: 50vh;
+    margin-top: 3vh;
+    margin-left: 4%;
+}
+
+.logoFinal {
+    width: 100%;
+    height: 20vh;
+    text-align: center;
+}
+
+.redesFinal {
+    display: flex;
+    justify-content: center;
+}
+
+.redesFinal img {
+    margin: 1%;
+    margin-top: -5vh;
+    cursor: pointer;
+}
+
+.divDireitos {
+    text-align: center;
+    margin-top: 2vh;
+}
+
+.divDireitos h2 {
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .logoFinal img {
+        width: 80%;
+        height: 50%;
+    }
+
+    .redesFinal img{
+        width: 20%;
+    }
+
+}

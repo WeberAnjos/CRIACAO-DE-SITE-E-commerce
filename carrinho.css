@@ -1,0 +1,548 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    height: 10vh;
+    background-color: #160D18;
+    display: flex;
+    position: fixed;
+}
+
+.logoDiv {
+    width: 10%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+.logoDiv img {
+    margin-left: 10%;
+}
+
+.pesquisa {
+    width: 65%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+.pesquisa form {
+    width: 100%;
+}
+
+.pesquisa input {
+    width: 100%;
+    height: 5vh;
+    border-radius: 30px;
+    padding-left: 2%;
+}
+
+.login {
+    width: 20%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.login a:hover {
+    background-color: #002136;
+    border: 1px solid #23145B;
+    transition: 0.5s;
+}
+
+.login a {
+    color: white;
+    text-decoration: none;
+    padding: 1vh 10%;
+    background-color: #093A59;
+    border-radius: 12px;
+    margin-left: 15%;
+    font-size: 17px;
+    border: 1px solid #002136;
+}
+
+.menu {
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    background-color: #093A59;
+    display: none;
+    right: 0;
+}
+
+.imgMenu {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+#check {
+    opacity: 0;
+}
+
+#check:checked ~ .menu {
+    display: block;
+}
+
+.cabeca {
+    width: 100%;
+    height: 10vh;
+    background-color: #160D18;
+    display: flex;
+}
+
+.menuLogo {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    margin-left: 4%;
+}
+
+.imgVolta {
+    width: 50%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 5%;
+    cursor: pointer;
+}
+
+.paginas {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.paginas a {
+    margin-top: 4vh;
+    padding: 1vh 3%;
+    background-color: #002136;
+    width: 160px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 10px;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+.menuCadastre {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .logoDiv {
+        display: none;
+    }
+
+    .pesquisa {
+        width: 90%;
+        margin-left: 2%;
+    }
+
+    .login {
+        display: none;
+    }
+    
+    .menuCadastre {
+        display: block;
+    }
+}
+
+.redesMenu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.redesMenu img {
+    margin: 2%;
+    cursor: pointer;
+}
+
+.direitosMenu {
+    text-align: center;
+    margin-top: 5vh;
+}
+
+.direitosMenu h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#parte2 {
+    width: 100%;
+    height: auto;
+    background-color: #211453;
+    padding-top: 10vh;
+    padding-bottom: 8vh;
+}
+
+.titulos {
+    margin: 3%;
+}
+
+.titulos h2 {
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.titulos h3 {
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+}
+
+.jogos {
+    width: 57%;
+    height: auto;
+    margin: 0 3%;
+}
+
+.jogo {
+    width: 95%;
+    height: 24vh;
+    background-color: #093A59;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 2vh;
+}
+
+.ajogo {
+    text-decoration: none;
+}
+
+.org00 h2{
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 22px;
+    margin: 0 4%;
+}   
+
+.img00 {
+    margin-left: 2%;
+}
+
+.estrelas {
+    display: flex;
+    margin: 0 4%;
+}
+
+.org00 h3 {
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 3vh 4%;
+}
+
+.pagar {
+    width: 35%;
+    height: auto;
+}
+
+.pedido {
+    width: 90%;
+    height: auto;
+    border-radius: 5px;
+    background-color: #093A59;
+}
+
+.h01 {
+    margin: 0 4% 2vh;
+    padding-top: 2vh;
+    font-size: 28px;
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.informa {
+    display: flex;
+}
+
+.informa div {
+    width: 50%;
+}
+
+.h02 {
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0 15% 0.6vh;
+}
+
+.pedido hr {
+    width: 90%;
+    color: #160D18;
+    margin-top: 5vh;
+}
+
+.h03 {
+    color: white;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 25px;
+    margin-left: 15%;
+}
+
+.h04 {
+    color: green;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 25px;
+}
+
+.informa2 {
+    display: flex;
+}
+
+.informa2 div {
+    width: 50%;
+}
+
+.botao {
+    width: 90%;
+    text-align: center;
+    margin: 4vh 0;
+    background-color: #093A59;
+    padding: 3vh 0;
+    border-radius: 10px;
+}
+
+.finalizar {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+.botao:hover {
+    background-color: #002136;
+    transition: 0.5s;
+}
+
+.continuar {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+.continuar:hover {
+    background-color: #002136;
+    transition: 0.5s;
+}
+
+.codigo {
+    width: 90%;
+    height: 30vh;
+    background-color: #093A59;
+    border-radius: 5px;
+}
+
+.codigo h2 {
+    font-size: 25px;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+    padding: 4%;
+}
+
+.grupo {
+    position: relative;
+    margin-left: 7%;
+    display: flex;
+}
+
+.grupo input {
+    font-size: 16px;
+    padding: 10px 10px 10px 5px;
+    display: block;
+    width: 70%;
+    outline: none;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid black;
+}
+
+.grupo label {
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+}
+
+.grupo input:focus~label {
+    top: -17px;
+    font-size: 14px;
+    color: rgb(114, 113, 113);
+    transition: 0.3s;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.grupo input:focus {
+    border-bottom-color: white;
+    transition: 0.3s;
+}
+
+.grupo label {
+    position: absolute;
+    left: 5px;
+    top: 10px;
+    color: white;
+}
+
+.grupo button {
+    margin-left: 2%;
+    background-color: white;
+    border: 0;
+    width: 20%;
+    border: 1px;
+}
+
+.grupo button:hover {
+    background-color: #23145B;
+    transition: 0.5s;
+    color: white;
+    border: 1px solid black;
+}
+
+@media (max-width: 999px) {
+    .info {
+        display: block;
+    }
+
+    .jogos {
+        width: 100%;
+    }
+
+    .pagar {
+        width: 100%;
+        margin: 0 3%;
+    }
+
+    .pedido {
+        width: 95%;
+    }
+
+    .codigo {
+        width: 95%;
+    }
+
+    .org01 {
+        display: flex;
+    }
+
+    .org01 div {
+        width: 35%;
+        height: auto;
+        padding: 2vh 0;
+        margin-right: 2%;
+    }
+}
+
+.rodape {
+    background-color: #160D18;
+    width: 100%;
+    height: auto;
+    padding-bottom: 3vh;
+}
+
+.orgFinal {
+    display: flex;
+}
+
+.divFinal1 {
+    width: 20%;
+    height: 50vh;
+    margin: 3vh 0 0 4%;
+    display: flex;
+    flex-direction: column;
+}
+
+.divFinal1 h2 {
+    color: white;
+    background-color: #093A59;
+    padding: 1vh 4%;
+    width: 90%;
+    border-radius: 15px;
+}
+
+.AlinhamentoFinal {
+    width: 100%;
+    text-align: center;
+}
+
+.divFinal1 a {
+    color: white;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 19px;
+    margin-top: 1.5vh;
+}
+
+.divFinal1 a:hover{
+    text-decoration: underline;
+}
+
+.redes {
+    width: 25%;
+    height: 50vh;
+    margin-top: 3vh;
+    margin-left: 4%;
+}
+
+.logoFinal {
+    width: 100%;
+    height: 20vh;
+    text-align: center;
+}
+
+.redesFinal {
+    display: flex;
+    justify-content: center;
+}
+
+.redesFinal img {
+    margin: 1%;
+    margin-top: -5vh;
+    cursor: pointer;
+}
+
+.divDireitos {
+    text-align: center;
+    margin-top: 2vh;
+}
+
+.divDireitos h2 {
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .logoFinal img {
+        width: 80%;
+        height: 50%;
+    }
+
+    .redesFinal img{
+        width: 20%;
+    }
+
+}
